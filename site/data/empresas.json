@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T03:40:41+00:00",
+ "actualizado": "2026-12-02T11:40:07+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -41,7 +41,7 @@
    "mexicana": false,
    "parecido_pilou": 82,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Finantres: Aprende a invertir bien y compara plataformas",
@@ -83,7 +83,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -114,6 +114,20 @@
    "ultima_vez": "2026-11-19T21:15:46+00:00"
   },
   {
+   "empresa": "Fiscalidad México - Blog",
+   "web": "https://fiscalidadmx.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "Descubre todo sobre FISCALIDAD en México: guías, noticias y asesoría para cumplir tus obligaciones fiscales de forma eficiente y actualizada.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 82,
+   "primera_vez": "2026-11-11T20:05:00+00:00",
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
+  },
+  {
    "empresa": "Finantres México: Te ayuda a encontrar tu plataforma de inversión",
    "web": "https://finantres.mx/",
    "pais_probable": "México",
@@ -125,7 +139,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
@@ -135,11 +149,11 @@
    "descripcion": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
    "instagram": "https://www.instagram.com/fintual/",
    "linkedin": "https://www.linkedin.com/company/fintual/",
-   "email": "",
+   "email": "hola@fintual.com",
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Inicio | Morado",
@@ -153,7 +167,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -181,7 +195,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Bolsa de Chile | IPSA en Tiempo Real | Portal #1 de Inversiones",
@@ -195,7 +209,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-11-24T00:40:30+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Scotiabank México | Tienes Más de lo que Crees",
@@ -279,7 +293,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Principales noticias de Colombia y el mundo | La FM",
@@ -310,20 +324,6 @@
    "ultima_vez": "2026-11-27T21:53:02+00:00"
   },
   {
-   "empresa": "Fiscalidad México - Blog",
-   "web": "https://fiscalidadmx.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, mujeres, educacion, asesoria, empresas_b2b, latam, digital",
-   "descripcion": "Descubre todo sobre FISCALIDAD en México: guías, noticias y asesoría para cumplir tus obligaciones fiscales de forma eficiente y actualizada.",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 76,
-   "primera_vez": "2026-11-11T20:05:00+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
-  },
-  {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
    "web": "https://asesoresinversion.com/",
    "pais_probable": "México",
@@ -335,7 +335,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
@@ -349,7 +349,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-25T22:13:18+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Tandazo — Recibe $50,000 a $220,000 sin buró, $2,500 fijos",
@@ -433,7 +433,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Microwd - Nicaragua",
@@ -447,7 +447,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Escuela profesional de traders - NovatosTrading Club",
@@ -531,7 +531,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-21T18:01:15+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "FG Academia — Educación Financiera e Inversiones para Argentina",
@@ -615,7 +615,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-04T20:22:01+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Mejor Broker de Bolsa – Análisis, revisión y opinión de brokers",
@@ -685,7 +685,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-11T20:05:00+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "InverArg – Inverti en Bolsa y Criptomonedas",
@@ -755,7 +755,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Software Fortia para la automatización de RRHH en grandes empresas",
@@ -825,7 +825,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-11-28T20:49:05+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Bolsa24: Análisis y Comparativas de brokers para invertir con confianza",
@@ -937,7 +937,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "MEMIVI – Mejorando mi vida",
@@ -1150,20 +1150,6 @@
    "ultima_vez": "2026-11-27T21:53:02+00:00"
   },
   {
-   "empresa": "Radio Pauta 100.5",
-   "web": "https://www.pauta.cl/",
-   "pais_probable": "Chile",
-   "rasgos": "inversion, principiantes, educacion, asesoria, latam, digital",
-   "descripcion": "Pauta es un medio de comunicación que busca influir positivamente en la sociedad, a través de la entrega de contenidos que ayuden a su audiencia a conocer y entender la realidad.",
-   "instagram": "https://www.instagram.com/pauta.cl/",
-   "linkedin": "https://www.linkedin.com/company/pauta-cl/",
-   "email": "hola@hola.cl",
-   "mexicana": false,
-   "parecido_pilou": 65,
-   "primera_vez": "2026-11-15T19:18:52+00:00",
-   "ultima_vez": "2026-11-27T21:53:02+00:00"
-  },
-  {
    "empresa": "Mejores tasas de CETES, SOFIPOs y bancos | Mis Finanzas Digitales",
    "web": "https://misfinanzasdigitales.com/",
    "pais_probable": "México",
@@ -1217,7 +1203,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Funds Society - Punto de encuentro para la industria de Asset y Wealth Management",
@@ -1301,7 +1287,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Franco Martini",
@@ -1343,7 +1329,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Finanzas Transparentes | Finsus",
@@ -1357,7 +1343,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Burcamp",
@@ -1399,7 +1385,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Microsip – El ERP hecho para tu empresa ¡Maximiza el potencial!",
@@ -1427,7 +1413,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-11-01T18:20:37+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "EbankingNews by Digital Bank LATAM",
@@ -1651,7 +1637,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "W Radio México | Radio en vivo, últimas noticias y entrevistas | W Radio México",
@@ -1680,6 +1666,20 @@
    "parecido_pilou": 59,
    "primera_vez": "2026-11-26T22:11:57+00:00",
    "ultima_vez": "2026-11-27T21:53:02+00:00"
+  },
+  {
+   "empresa": "Radio Pauta 100.5",
+   "web": "https://www.pauta.cl/",
+   "pais_probable": "Chile",
+   "rasgos": "inversion, educacion, asesoria, latam, digital",
+   "descripcion": "Pauta es un medio de comunicación que busca influir positivamente en la sociedad, a través de la entrega de contenidos que ayuden a su audiencia a conocer y entender la realidad.",
+   "instagram": "https://www.instagram.com/pauta.cl/",
+   "linkedin": "https://www.linkedin.com/company/pauta-cl/",
+   "email": "hola@hola.cl",
+   "mexicana": false,
+   "parecido_pilou": 53,
+   "primera_vez": "2026-11-15T19:18:52+00:00",
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Últimas noticias del Perú y el Mundo | La República",
@@ -1791,7 +1791,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Microwd Inversiones - genera impacto social",
@@ -1805,7 +1805,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Información sobre negocios financieros en México",
@@ -1931,7 +1931,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-24T16:32:11+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Plataforma de Beneficios Para Empleados | minu",
@@ -1987,7 +1987,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-30T18:29:50+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Pagoralia · Cobranza recurrente automatizada para empresas de servicios",
@@ -2183,7 +2183,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-11-26T22:11:57+00:00",
-   "ultima_vez": "2026-11-26T22:11:57+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Finxard | Plataforma de Inversión y Análisis Bursátil en Colombia",
@@ -2197,7 +2197,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Free Financial Guidance Advice for Women: Get Trusted Help",
@@ -2230,16 +2230,16 @@
   {
    "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
    "web": "https://mifinguia.com/",
-   "pais_probable": "Colombia",
+   "pais_probable": "México",
    "rasgos": "inversion, ahorro, educacion, latam, digital",
    "descripcion": "Compara cuentas bancarias y seguros con fuentes oficiales. Guías para Perú, México y Colombia, directorio financiero y calculadoras en español.",
    "instagram": "",
    "linkedin": "",
    "email": "",
-   "mexicana": false,
+   "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Revista Veritas",
@@ -2603,7 +2603,7 @@
    "mexicana": false,
    "parecido_pilou": 47,
    "primera_vez": "2026-11-26T22:11:57+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "One moment, please...",
@@ -2636,16 +2636,16 @@
   {
    "empresa": "Startups, tecnología e IA en español | El Ecosistema Startup",
    "web": "https://ecosistemastartup.com/",
-   "pais_probable": "México",
+   "pais_probable": "Colombia",
    "rasgos": "inversion, educacion, latam, digital",
    "descripcion": "El medio del ecosistema emprendedor hispanohablante: startups, tecnología, inteligencia artificial y financiamiento, cada día.",
    "instagram": "https://www.instagram.com/elecosistemastartup/",
    "linkedin": "https://www.linkedin.com/company/elecosistemastartup/",
    "email": "hola@ecosistemastartup.com",
-   "mexicana": true,
+   "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "GBMfondos",
@@ -2659,7 +2659,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Home - GBM",
@@ -2743,7 +2743,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-22T17:55:44+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Inicio - FIMSE Asesoría Patrimonial Independiente S de RL de CV",
@@ -2953,7 +2953,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-28T20:49:05+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Home | SURA Investments",
