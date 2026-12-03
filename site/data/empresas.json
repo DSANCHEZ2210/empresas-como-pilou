@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T11:40:07+00:00",
+ "actualizado": "2026-12-03T15:44:10+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -41,7 +41,7 @@
    "mexicana": false,
    "parecido_pilou": 82,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Finantres: Aprende a invertir bien y compara plataformas",
@@ -83,7 +83,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -139,21 +139,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
-  },
-  {
-   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
-   "web": "https://fintual.cl/",
-   "pais_probable": "Chile",
-   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, regulada, latam, digital",
-   "descripcion": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
-   "instagram": "https://www.instagram.com/fintual/",
-   "linkedin": "https://www.linkedin.com/company/fintual/",
-   "email": "hola@fintual.com",
-   "mexicana": false,
-   "parecido_pilou": 76,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Inicio | Morado",
@@ -195,7 +181,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Bolsa de Chile | IPSA en Tiempo Real | Portal #1 de Inversiones",
@@ -209,7 +195,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Scotiabank México | Tienes Más de lo que Crees",
@@ -293,7 +279,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Principales noticias de Colombia y el mundo | La FM",
@@ -310,20 +296,6 @@
    "ultima_vez": "2026-11-26T22:11:57+00:00"
   },
   {
-   "empresa": "FinanMercado México: mercados, trading y brókers",
-   "web": "https://finanmercado.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, regulada, latam, digital",
-   "descripcion": "Noticias de mercados, Forex, Banxico, brókers, fondeo y promociones explicadas con claridad para traders e inversores en México.",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 76,
-   "primera_vez": "2026-11-27T21:53:02+00:00",
-   "ultima_vez": "2026-11-27T21:53:02+00:00"
-  },
-  {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
    "web": "https://asesoresinversion.com/",
    "pais_probable": "México",
@@ -335,7 +307,35 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
+   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
+   "web": "https://www.bbva.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
+   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-10-17T16:13:21+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
+   "empresa": "FinanMercado México: mercados, trading y brókers",
+   "web": "https://finanmercado.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, principiantes, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "Noticias de mercados, Forex, Banxico, brókers, fondeo y promociones explicadas con claridad para traders e inversores en México.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 71,
+   "primera_vez": "2026-11-27T21:53:02+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
@@ -433,7 +433,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Microwd - Nicaragua",
@@ -531,7 +531,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-21T18:01:15+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "FG Academia — Educación Financiera e Inversiones para Argentina",
@@ -545,7 +545,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-27T18:39:08+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Revista Emprendedores | Portada",
@@ -615,7 +615,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-04T20:22:01+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Mejor Broker de Bolsa – Análisis, revisión y opinión de brokers",
@@ -755,7 +755,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Software Fortia para la automatización de RRHH en grandes empresas",
@@ -774,16 +774,16 @@
   {
    "empresa": "Economipedia: Aprende finanzas e inversiones de forma fácil",
    "web": "https://economipedia.com/",
-   "pais_probable": "España",
+   "pais_probable": "México",
    "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, latam, digital",
    "descripcion": "Educación financiera en español desde 2012: Más de 8.000 conceptos explicados, guías de inversión y formación para invertir con cabeza.",
    "instagram": "https://instagram.com/economipedia/",
    "linkedin": "https://www.linkedin.com/company/economipedia",
    "email": "",
-   "mexicana": false,
+   "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "EconomiaeInversion.com - Noticias y actualidad en Economía, Inversión, Finanzas y Mercado Inmobiliario",
@@ -797,7 +797,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-21T18:01:15+00:00",
-   "ultima_vez": "2026-11-25T22:13:18+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Homepage - Mundo Ejecutivo Nuevo Leon",
@@ -811,7 +811,35 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-31T17:34:43+00:00",
-   "ultima_vez": "2026-11-28T20:49:05+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
+   "empresa": "Funds Society - Punto de encuentro para la industria de Asset y Wealth Management",
+   "web": "https://www.fundssociety.com/",
+   "pais_probable": "España",
+   "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, regulada, latam, digital",
+   "descripcion": "Punto de encuentro para la industria de Asset y Wealth Management",
+   "instagram": "https://www.instagram.com/fundssociety/",
+   "linkedin": "https://www.linkedin.com/company/funds-society/",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 71,
+   "primera_vez": "2026-10-18T16:27:03+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
+   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
+   "web": "https://fintual.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, regulada, latam, digital",
+   "descripcion": "Organiza tus ahorros invirtiendo en alternativas simples y reguladas por la CNBV, con comisiones bajas. Sin papeleos ni letra chica.",
+   "instagram": "https://www.instagram.com/fintualmx/",
+   "linkedin": "https://www.linkedin.com/company/fintual/",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 71,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Startups Argentina — Startup directory and jobs",
@@ -853,7 +881,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Teia Invest | Educación financiera e inversiones para mujeres en Colombia y LATAM",
@@ -937,7 +965,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "MEMIVI – Mejorando mi vida",
@@ -1122,20 +1150,6 @@
    "ultima_vez": "2026-11-14T18:42:34+00:00"
   },
   {
-   "empresa": "POSTA",
-   "web": "https://www.posta.com.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, mujeres, educacion, latam, digital",
-   "descripcion": "Creamos contenidos innovadores dándole un toque cool y 100 por ciento confiable. Llevamos las noticias más destacadas con presencia en 16 estados de México",
-   "instagram": "https://www.instagram.com/postamx/",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 65,
-   "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-11-24T00:40:30+00:00"
-  },
-  {
    "empresa": "Banco Azteca, tu banca en línea | Sueñas, Decides, Logras",
    "web": "https://www.bancoazteca.com.mx/",
    "pais_probable": "",
@@ -1178,46 +1192,18 @@
    "ultima_vez": "2026-11-27T21:53:02+00:00"
   },
   {
-   "empresa": "Marketb2b - es un marketplace B2B de productos industriales y de consumo",
-   "web": "https://marketb2b.mx/",
+   "empresa": "POSTA",
+   "web": "https://www.posta.com.mx/",
    "pais_probable": "México",
-   "rasgos": "ahorro, mujeres, educacion, asesoria, empresas_b2b, latam, digital",
-   "descripcion": "Marketplace B2B |  Publica tus productos | Sin comisiones | Generamos tráfico orgánico hacia tus productos | Incremeta tus ventas.",
-   "instagram": "",
+   "rasgos": "inversion, mujeres, educacion, latam, digital",
+   "descripcion": "Creamos contenidos innovadores dándole un toque cool y 100 por ciento confiable. Llevamos las noticias más destacadas con presencia en 16 estados de México",
+   "instagram": "https://www.instagram.com/postamx/",
    "linkedin": "",
    "email": "",
    "mexicana": true,
-   "parecido_pilou": 65,
-   "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
-  },
-  {
-   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
-   "web": "https://www.bbva.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, educacion, asesoria, latam, digital",
-   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 59,
-   "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
-  },
-  {
-   "empresa": "Funds Society - Punto de encuentro para la industria de Asset y Wealth Management",
-   "web": "https://www.fundssociety.com/",
-   "pais_probable": "España",
-   "rasgos": "inversion, educacion, asesoria, empresas_b2b, latam, digital",
-   "descripcion": "Punto de encuentro para la industria de Asset y Wealth Management",
-   "instagram": "https://www.instagram.com/fundssociety/",
-   "linkedin": "https://www.linkedin.com/company/funds-society/",
-   "email": "",
-   "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-11-17T21:34:31+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "FinTech in Mexico — Inteligencia FinTech México",
@@ -1273,21 +1259,21 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Flink – Venture Capital",
    "web": "https://flink.co/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, latam",
-   "descripcion": "En FLINK, nos enorgullecemos de contar con un equipo altamente experimentado en el desarrollo y crecimiento empresarial, el venture capital y la banca de inversión. Estamos aquí para guiar tu empresa hacia el éxito con nuestra experiencia y dedicación.",
+   "descripcion": "En FLINK, nos enorgullecemos de contar con un equipo altamente experimentado en el desarrollo y crecimiento empresarial, el venture capital y la banca de inversión.",
    "instagram": "",
    "linkedin": "https://www.linkedin.com/company/flink-co/",
    "email": "info@flink.co",
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Franco Martini",
@@ -1329,7 +1315,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Finanzas Transparentes | Finsus",
@@ -1385,7 +1371,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Microsip – El ERP hecho para tu empresa ¡Maximiza el potencial!",
@@ -1668,6 +1654,20 @@
    "ultima_vez": "2026-11-27T21:53:02+00:00"
   },
   {
+   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
+   "web": "https://fintual.cl/",
+   "pais_probable": "Chile",
+   "rasgos": "inversion, ahorro, educacion, regulada, latam, digital",
+   "descripcion": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
+   "instagram": "https://www.instagram.com/fintual/",
+   "linkedin": "https://www.linkedin.com/company/fintual/",
+   "email": "hola@fintual.com",
+   "mexicana": false,
+   "parecido_pilou": 53,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
    "empresa": "Radio Pauta 100.5",
    "web": "https://www.pauta.cl/",
    "pais_probable": "Chile",
@@ -1707,7 +1707,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Préstamos Personales en Línea Finan.mx - Créditos Confiables",
@@ -1749,7 +1749,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-24T22:58:28+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Software de Crédito - Administra tu cartera - Software para Sofom",
@@ -1763,7 +1763,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Diario de Trading con IA para Traders | Awake Trader | Awake Trader",
@@ -1778,20 +1778,6 @@
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
    "ultima_vez": "2026-10-16T14:12:38+00:00"
-  },
-  {
-   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
-   "web": "https://fintual.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, asesoria, regulada, latam, digital",
-   "descripcion": "Organiza tus ahorros invirtiendo en alternativas simples y reguladas por la CNBV, con comisiones bajas. Sin papeleos ni letra chica.",
-   "instagram": "https://www.instagram.com/fintualmx/",
-   "linkedin": "https://www.linkedin.com/company/fintual/",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 53,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Microwd Inversiones - genera impacto social",
@@ -1847,7 +1833,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Latinas Invest — Money, Investing and Ownership for Latina Women",
@@ -1931,7 +1917,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-24T16:32:11+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Plataforma de Beneficios Para Empleados | minu",
@@ -1945,7 +1931,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-25T17:01:26+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "108 Investments | Gestión Patrimonial e Inversiones",
@@ -2211,7 +2197,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-11-29T21:13:35+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Banca Mifel | Sitio Personas",
@@ -2228,6 +2214,20 @@
    "ultima_vez": "2026-12-01T03:40:41+00:00"
   },
   {
+   "empresa": "Marketb2b - es un marketplace B2B de productos industriales y de consumo",
+   "web": "https://marketb2b.mx/",
+   "pais_probable": "México",
+   "rasgos": "mujeres, educacion, empresas_b2b, latam, digital",
+   "descripcion": "Marketplace B2B |  Publica tus productos | Sin comisiones | Generamos tráfico orgánico hacia tus productos | Incremeta tus ventas.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 47,
+   "primera_vez": "2026-10-17T16:13:21+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
    "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
    "web": "https://mifinguia.com/",
    "pais_probable": "México",
@@ -2239,7 +2239,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Revista Veritas",
@@ -2267,7 +2267,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "BioBioChile - La Red de Prensa Más Grande de Chile",
@@ -2337,7 +2337,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Puntored",
@@ -2771,7 +2771,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-10-29T18:52:49+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "La plataforma de Employee Engagement y RRHH | GOintegro",
@@ -2779,13 +2779,13 @@
    "pais_probable": "Uruguay",
    "rasgos": "educacion, asesoria, empresas_b2b, latam, digital",
    "descripcion": "Potencia la cultura y el employee engagement de tu empresa con GOintegro. Comunicación interna, reconocimientos, beneficios y más. +500 clientes en LATAM.",
-   "instagram": "",
-   "linkedin": "",
+   "instagram": "https://www.instagram.com/gointegro/",
+   "linkedin": "https://www.linkedin.com/company/gointegro/",
    "email": "marketing@gointegro.com, sales@gointegro.com",
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-02T22:15:29+00:00",
-   "ultima_vez": "2026-11-16T22:49:19+00:00"
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
    "empresa": "Desarrollo de software en Argentina | DevelopArgentina",
@@ -2968,6 +2968,34 @@
    "parecido_pilou": 41,
    "primera_vez": "2026-11-28T20:49:05+00:00",
    "ultima_vez": "2026-11-28T20:49:05+00:00"
+  },
+  {
+   "empresa": "XTB – Investing, Savings & Trading Platform | XTB",
+   "web": "https://www.xtb.com/",
+   "pais_probable": "Chile",
+   "rasgos": "inversion, educacion, latam, digital",
+   "descripcion": "Trade stocks, ETFs and forex, or earn 6% AER on your Flexible Cash ISA. One platform for all your financial goals. No fees. FSCS protected.",
+   "instagram": "https://www.instagram.com/xtb_uk/",
+   "linkedin": "",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 41,
+   "primera_vez": "2026-12-03T15:44:10+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
+   "empresa": "Inicio | Ayuda Fintual México",
+   "web": "https://ayuda.fintual.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, regulada, latam, digital",
+   "descripcion": "Ayuda Fintual México",
+   "instagram": "",
+   "linkedin": "https://www.linkedin.com/company/fintual",
+   "email": "legal@intercom.io",
+   "mexicana": true,
+   "parecido_pilou": 41,
+   "primera_vez": "2026-12-03T15:44:10+00:00",
+   "ultima_vez": "2026-12-03T15:44:10+00:00"
   }
  ]
 }
