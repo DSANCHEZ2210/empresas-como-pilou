@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:44:10+00:00",
+ "actualizado": "2026-12-04T21:28:08+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -28,6 +28,20 @@
    "parecido_pilou": 88,
    "primera_vez": "2026-11-26T22:11:57+00:00",
    "ultima_vez": "2026-11-28T20:49:05+00:00"
+  },
+  {
+   "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
+   "web": "https://www.las2orillas.co/",
+   "pais_probable": "Colombia",
+   "rasgos": "inversion, mujeres, principiantes, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
+   "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
+   "linkedin": "https://www.linkedin.com/company/las2orillasco/",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 88,
+   "primera_vez": "2026-12-04T21:28:08+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Mujer Financiera | Cursos de finanzas e inversiones desde cero",
@@ -83,7 +97,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -139,21 +153,21 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Inicio | Morado",
    "web": "https://www.moradocolombia.com/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "En Morado, creemos en el poder de las oportunidades. Nuestra misión es brindar acceso a soluciones financieras ágiles y flexibles que impulsen el crecimiento de emprendedores y negocios en Colombia y Latinoamérica.",
+   "descripcion": "Morado ofrece soluciones de crédito flexibles y estratégicas para impulsar negocios, además de productos de belleza y financiamiento para emprendedoras en América Latina.",
    "instagram": "https://www.instagram.com/moradocolombia/",
    "linkedin": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://co.linkedin.com/company/moradoweb&ved=2ahUKEwjvoc_VibqLAxUpRTABHT2iALwQFnoECAkQAQ&usg=AOvVaw3dE0oCYMWsMrcbtNFfbn9g",
    "email": "contacto@morado.app",
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -282,20 +296,6 @@
    "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
-   "empresa": "Principales noticias de Colombia y el mundo | La FM",
-   "web": "https://www.lafm.com.co/",
-   "pais_probable": "Colombia",
-   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Entérate de las noticias de Colombia y el mundo al instante. Información de última hora, verificada, análisis y opinión. Mantente bien informado cada día.",
-   "instagram": "https://www.instagram.com/lafmoficial/",
-   "linkedin": "https://co.linkedin.com/company/rcnradio",
-   "email": "",
-   "mexicana": false,
-   "parecido_pilou": 76,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-26T22:11:57+00:00"
-  },
-  {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
    "web": "https://asesoresinversion.com/",
    "pais_probable": "México",
@@ -307,7 +307,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
@@ -321,7 +321,35 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
+  },
+  {
+   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
+   "web": "https://fintual.cl/",
+   "pais_probable": "Chile",
+   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
+   "instagram": "https://www.instagram.com/fintual/",
+   "linkedin": "https://www.linkedin.com/company/fintual/",
+   "email": "hola@fintual.com",
+   "mexicana": false,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
+  },
+  {
+   "empresa": "Radio Pauta 100.5",
+   "web": "https://www.pauta.cl/",
+   "pais_probable": "Chile",
+   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
+   "descripcion": "Pauta es un medio de comunicación que busca influir positivamente en la sociedad, a través de la entrega de contenidos que ayuden a su audiencia a conocer y entender la realidad.",
+   "instagram": "https://www.instagram.com/pauta.cl/",
+   "linkedin": "https://www.linkedin.com/company/pauta-cl/",
+   "email": "hola@hola.cl",
+   "mexicana": false,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-11-15T19:18:52+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "FinanMercado México: mercados, trading y brókers",
@@ -336,20 +364,6 @@
    "parecido_pilou": 71,
    "primera_vez": "2026-11-27T21:53:02+00:00",
    "ultima_vez": "2026-12-03T15:44:10+00:00"
-  },
-  {
-   "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
-   "web": "https://www.unotv.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, mujeres, asesoria, empresas_b2b, regulada, latam, digital",
-   "descripcion": "Noticias de hoy y última hora en México y el mundo: temas nacionales, políticos, espectáculos, cultura, finanzas y deportes. Infórmate en Uno TV.",
-   "instagram": "https://www.instagram.com/unotv_",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 71,
-   "primera_vez": "2026-11-25T22:13:18+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
    "empresa": "Tandazo — Recibe $50,000 a $220,000 sin buró, $2,500 fijos",
@@ -433,7 +447,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Microwd - Nicaragua",
@@ -447,7 +461,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Escuela profesional de traders - NovatosTrading Club",
@@ -531,7 +545,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-21T18:01:15+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "FG Academia — Educación Financiera e Inversiones para Argentina",
@@ -615,7 +629,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-04T20:22:01+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Mejor Broker de Bolsa – Análisis, revisión y opinión de brokers",
@@ -755,7 +769,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Software Fortia para la automatización de RRHH en grandes empresas",
@@ -783,7 +797,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "EconomiaeInversion.com - Noticias y actualidad en Economía, Inversión, Finanzas y Mercado Inmobiliario",
@@ -828,18 +842,32 @@
    "ultima_vez": "2026-12-03T15:44:10+00:00"
   },
   {
-   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
-   "web": "https://fintual.mx/",
+   "empresa": "Principales noticias de Colombia y el mundo | La FM",
+   "web": "https://www.lafm.com.co/",
+   "pais_probable": "Colombia",
+   "rasgos": "inversion, mujeres, educacion, regulada, latam, digital",
+   "descripcion": "Entérate de las noticias de Colombia y el mundo al instante. Información de última hora, verificada, análisis y opinión. Mantente bien informado cada día.",
+   "instagram": "https://www.instagram.com/lafmoficial/",
+   "linkedin": "https://co.linkedin.com/company/rcnradio",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 65,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
+  },
+  {
+   "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
+   "web": "https://www.unotv.com/",
    "pais_probable": "México",
-   "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, regulada, latam, digital",
-   "descripcion": "Organiza tus ahorros invirtiendo en alternativas simples y reguladas por la CNBV, con comisiones bajas. Sin papeleos ni letra chica.",
-   "instagram": "https://www.instagram.com/fintualmx/",
-   "linkedin": "https://www.linkedin.com/company/fintual/",
+   "rasgos": "inversion, principiantes, asesoria, empresas_b2b, regulada, latam, digital",
+   "descripcion": "Noticias de hoy y última hora en México y el mundo: temas nacionales, políticos, espectáculos, cultura, finanzas y deportes. Infórmate en Uno TV.",
+   "instagram": "https://www.instagram.com/unotv_",
+   "linkedin": "",
    "email": "",
    "mexicana": true,
-   "parecido_pilou": 71,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "parecido_pilou": 65,
+   "primera_vez": "2026-11-25T22:13:18+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Startups Argentina — Startup directory and jobs",
@@ -909,7 +937,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Mujer Emprende",
@@ -1315,7 +1343,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Finanzas Transparentes | Finsus",
@@ -1329,7 +1357,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Burcamp",
@@ -1399,7 +1427,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-11-01T18:20:37+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "EbankingNews by Digital Bank LATAM",
@@ -1654,32 +1682,32 @@
    "ultima_vez": "2026-11-27T21:53:02+00:00"
   },
   {
-   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
-   "web": "https://fintual.cl/",
-   "pais_probable": "Chile",
-   "rasgos": "inversion, ahorro, educacion, regulada, latam, digital",
-   "descripcion": "Fintual es la app líder en inversiones reguladas en la región: +200 mil personas invierten fácil y sin mínimos en fondos, APV, acciones y ETFs.",
-   "instagram": "https://www.instagram.com/fintual/",
-   "linkedin": "https://www.linkedin.com/company/fintual/",
-   "email": "hola@fintual.com",
-   "mexicana": false,
-   "parecido_pilou": 53,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "empresa": "Finantech | Asesores en inversiones independientes",
+   "web": "https://www.finantech.com.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, educacion, asesoria, empresas_b2b, regulada, latam",
+   "descripcion": "Asesores en inversiones independientes registrados ante la CNBV. Desde 2002 revisamos tu cartera contra tu perfil cada día hábil; tu dinero sigue a tu nombre.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "contacto@finantech.com.mx",
+   "mexicana": true,
+   "parecido_pilou": 59,
+   "primera_vez": "2026-12-04T21:28:08+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
-   "empresa": "Radio Pauta 100.5",
-   "web": "https://www.pauta.cl/",
-   "pais_probable": "Chile",
-   "rasgos": "inversion, educacion, asesoria, latam, digital",
-   "descripcion": "Pauta es un medio de comunicación que busca influir positivamente en la sociedad, a través de la entrega de contenidos que ayuden a su audiencia a conocer y entender la realidad.",
-   "instagram": "https://www.instagram.com/pauta.cl/",
-   "linkedin": "https://www.linkedin.com/company/pauta-cl/",
-   "email": "hola@hola.cl",
-   "mexicana": false,
+   "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
+   "web": "https://fintual.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, asesoria, regulada, latam, digital",
+   "descripcion": "Organiza tus ahorros invirtiendo en alternativas simples y reguladas por la CNBV, con comisiones bajas. Sin papeleos ni letra chica.",
+   "instagram": "https://www.instagram.com/fintualmx/",
+   "linkedin": "https://www.linkedin.com/company/fintual/",
+   "email": "",
+   "mexicana": true,
    "parecido_pilou": 53,
-   "primera_vez": "2026-11-15T19:18:52+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Últimas noticias del Perú y el Mundo | La República",
@@ -1763,7 +1791,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Diario de Trading con IA para Traders | Awake Trader | Awake Trader",
@@ -1791,7 +1819,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Información sobre negocios financieros en México",
@@ -1805,7 +1833,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-11-28T20:49:05+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "GodinMX — Todo para el godín mexicano | GodinMX",
@@ -1917,7 +1945,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-24T16:32:11+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Plataforma de Beneficios Para Empleados | minu",
@@ -2230,16 +2258,16 @@
   {
    "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
    "web": "https://mifinguia.com/",
-   "pais_probable": "México",
+   "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, educacion, latam, digital",
    "descripcion": "Compara cuentas bancarias y seguros con fuentes oficiales. Guías para Perú, México y Colombia, directorio financiero y calculadoras en español.",
    "instagram": "",
    "linkedin": "",
    "email": "",
-   "mexicana": true,
+   "mexicana": false,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-03T15:44:10+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Revista Veritas",
@@ -2636,7 +2664,7 @@
   {
    "empresa": "Startups, tecnología e IA en español | El Ecosistema Startup",
    "web": "https://ecosistemastartup.com/",
-   "pais_probable": "Colombia",
+   "pais_probable": "Chile",
    "rasgos": "inversion, educacion, latam, digital",
    "descripcion": "El medio del ecosistema emprendedor hispanohablante: startups, tecnología, inteligencia artificial y financiamiento, cada día.",
    "instagram": "https://www.instagram.com/elecosistemastartup/",
@@ -2645,7 +2673,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "GBMfondos",
@@ -2743,7 +2771,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-22T17:55:44+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-04T21:28:08+00:00"
   },
   {
    "empresa": "Inicio - FIMSE Asesoría Patrimonial Independiente S de RL de CV",
