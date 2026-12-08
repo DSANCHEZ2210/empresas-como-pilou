@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T02:51:46+00:00",
+ "actualizado": "2026-12-08T23:59:11+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -321,7 +321,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-08T02:51:46+00:00"
+   "ultima_vez": "2026-12-08T23:59:11+00:00"
   },
   {
    "empresa": "Radio Pauta 100.5",
@@ -772,20 +772,6 @@
    "ultima_vez": "2026-11-17T21:34:31+00:00"
   },
   {
-   "empresa": "Economipedia: Aprende finanzas e inversiones de forma fácil",
-   "web": "https://economipedia.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, latam, digital",
-   "descripcion": "Educación financiera en español desde 2012: Más de 8.000 conceptos explicados, guías de inversión y formación para invertir con cabeza.",
-   "instagram": "https://instagram.com/economipedia/",
-   "linkedin": "https://www.linkedin.com/company/economipedia",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 71,
-   "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-08T02:51:46+00:00"
-  },
-  {
    "empresa": "EconomiaeInversion.com - Noticias y actualidad en Economía, Inversión, Finanzas y Mercado Inmobiliario",
    "web": "https://economiaeinversion.com/",
    "pais_probable": "España",
@@ -868,6 +854,20 @@
    "parecido_pilou": 71,
    "primera_vez": "2026-11-09T22:56:20+00:00",
    "ultima_vez": "2026-12-08T02:51:46+00:00"
+  },
+  {
+   "empresa": "Economipedia: Aprende finanzas e inversiones de forma fácil",
+   "web": "https://economipedia.com/",
+   "pais_probable": "España",
+   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, empresas_b2b",
+   "descripcion": "Educación financiera en español desde 2012: Más de 8.000 conceptos explicados, guías de inversión y formación para invertir con cabeza.",
+   "instagram": "https://instagram.com/economipedia/",
+   "linkedin": "https://www.linkedin.com/company/economipedia",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 65,
+   "primera_vez": "2026-11-24T00:40:30+00:00",
+   "ultima_vez": "2026-12-08T23:59:11+00:00"
   },
   {
    "empresa": "Principales noticias de Colombia y el mundo | La FM",
@@ -1232,6 +1232,20 @@
    "parecido_pilou": 65,
    "primera_vez": "2026-11-02T22:15:29+00:00",
    "ultima_vez": "2026-11-27T21:53:02+00:00"
+  },
+  {
+   "empresa": "Antena 3 - La Televisión Líder en España | Noticias, Programas y Series",
+   "web": "https://www.antena3.com/",
+   "pais_probable": "España",
+   "rasgos": "ahorro, mujeres, principiantes, educacion, asesoria, empresas_b2b",
+   "descripcion": "Descubre todo sobre Antena 3, el canal de televisión más visto en España. En nuestra web oficial, te damos la última hora con Antena 3 Noticias, donde encontrarás cobertura en tiempo real de los eventos más importantes a nivel nacional e internacional. Sumérgete en el mundo del entretenimiento con p",
+   "instagram": "https://www.instagram.com/antena3com/",
+   "linkedin": "",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 65,
+   "primera_vez": "2026-12-08T23:59:11+00:00",
+   "ultima_vez": "2026-12-08T23:59:11+00:00"
   },
   {
    "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
@@ -1749,7 +1763,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-08T02:51:46+00:00"
+   "ultima_vez": "2026-12-08T23:59:11+00:00"
   },
   {
    "empresa": "ApartadoMex — Finanzas, IA, CETES y SAT para México 2026",
@@ -2676,6 +2690,20 @@
    "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
+   "empresa": "Definición.de",
+   "web": "https://definicion.de/",
+   "pais_probable": "",
+   "rasgos": "inversion, mujeres, educacion",
+   "descripcion": "Encuentra el significado que buscas en tu enciclopedia de referencia, Definicion.de",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 47,
+   "primera_vez": "2026-12-08T23:59:11+00:00",
+   "ultima_vez": "2026-12-08T23:59:11+00:00"
+  },
+  {
    "empresa": "Securities.io - Investable Science News: Blockchain, AI and Disruptive Technologies",
    "web": "https://www.securities.io/",
    "pais_probable": "",
@@ -2771,7 +2799,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-11-04T20:22:01+00:00"
+   "ultima_vez": "2026-12-08T23:59:11+00:00"
   },
   {
    "empresa": "Active Leasing :: Take it easy. Take it Leasing.",
