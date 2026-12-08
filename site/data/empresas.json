@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:10:00+00:00",
+ "actualizado": "2026-12-08T02:51:46+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -14,6 +14,20 @@
    "parecido_pilou": 94,
    "primera_vez": "2026-10-17T16:13:21+00:00",
    "ultima_vez": "2026-11-06T19:54:55+00:00"
+  },
+  {
+   "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
+   "web": "https://www.las2orillas.co/",
+   "pais_probable": "Colombia",
+   "rasgos": "inversion, ahorro, mujeres, principiantes, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
+   "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
+   "linkedin": "https://www.linkedin.com/company/las2orillasco/",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 94,
+   "primera_vez": "2026-12-04T21:28:08+00:00",
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Moneycura",
@@ -41,21 +55,7 @@
    "mexicana": false,
    "parecido_pilou": 88,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
-  },
-  {
-   "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
-   "web": "https://www.las2orillas.co/",
-   "pais_probable": "Colombia",
-   "rasgos": "inversion, mujeres, principiantes, educacion, asesoria, regulada, latam, digital",
-   "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
-   "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
-   "linkedin": "https://www.linkedin.com/company/las2orillasco/",
-   "email": "",
-   "mexicana": false,
-   "parecido_pilou": 88,
-   "primera_vez": "2026-12-04T21:28:08+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Finantres: Aprende a invertir bien y compara plataformas",
@@ -142,18 +142,18 @@
    "ultima_vez": "2026-12-02T11:40:07+00:00"
   },
   {
-   "empresa": "Finantres México: Te ayuda a encontrar tu plataforma de inversión",
+   "empresa": "Finantres México | Compara bancos, brokers e inversión",
    "web": "https://finantres.mx/",
    "pais_probable": "México",
    "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, regulada, latam, digital",
-   "descripcion": "Finantres México te ayuda a encontrar la plataforma de inversión perfecta para ti, de manera sencilla y sin rodeos. Hemos llegado para revolucionar la industria, pero, sobre todo, para apoyarte.",
+   "descripcion": "Compara los mejores bancos, brokers, cuentas, tarjetas y productos de inversión en México. Análisis especializados, metodologías públicas y guías financieras.",
    "instagram": "",
    "linkedin": "",
-   "email": "aleborjafu@gmail.com, contacto@finantres.com",
+   "email": "contacto@finantres.mx",
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Inicio | Morado",
@@ -167,7 +167,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -279,7 +279,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-18T21:11:14+00:00",
-   "ultima_vez": "2026-11-18T21:11:14+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "100 Ladrillos | Inversión Inmobiliaria en México",
@@ -293,7 +293,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
@@ -307,7 +307,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
@@ -321,21 +321,21 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Radio Pauta 100.5",
    "web": "https://www.pauta.cl/",
    "pais_probable": "Chile",
-   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
+   "rasgos": "inversion, mujeres, educacion, asesoria, latam, digital",
    "descripcion": "Pauta es un medio de comunicación que busca influir positivamente en la sociedad, a través de la entrega de contenidos que ayuden a su audiencia a conocer y entender la realidad.",
    "instagram": "https://www.instagram.com/pauta.cl/",
    "linkedin": "https://www.linkedin.com/company/pauta-cl/",
    "email": "hola@hola.cl",
    "mexicana": false,
-   "parecido_pilou": 76,
+   "parecido_pilou": 71,
    "primera_vez": "2026-11-15T19:18:52+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "FinanMercado México: mercados, trading y brókers",
@@ -345,11 +345,11 @@
    "descripcion": "Noticias de mercados, Forex, Banxico, brókers, fondeo y promociones explicadas con claridad para traders e inversores en México.",
    "instagram": "",
    "linkedin": "",
-   "email": "",
+   "email": "contacto@finanmercado.mx",
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-27T21:53:02+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Tandazo — Recibe $50,000 a $220,000 sin buró, $2,500 fijos",
@@ -363,7 +363,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Asesoría Financiera para Mujeres en México | Eunik",
@@ -377,7 +377,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "PLD México 2026: Software y Cumplimiento Antilavado | Regcheq",
@@ -447,7 +447,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Escuela profesional de traders - NovatosTrading Club",
@@ -531,7 +531,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-21T18:01:15+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "FG Academia — Educación Financiera e Inversiones para Argentina",
@@ -545,7 +545,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-27T18:39:08+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Revista Emprendedores | Portada",
@@ -573,7 +573,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Asesores Financieros en México | Retiro, Inversión y Seguros | EB Consulting",
@@ -713,7 +713,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Kapital: Soluciones financieras para empresas y personas | México",
@@ -755,7 +755,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Software Fortia para la automatización de RRHH en grandes empresas",
@@ -783,7 +783,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "EconomiaeInversion.com - Noticias y actualidad en Economía, Inversión, Finanzas y Mercado Inmobiliario",
@@ -797,7 +797,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-21T18:01:15+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Homepage - Mundo Ejecutivo Nuevo Leon",
@@ -856,6 +856,20 @@
    "ultima_vez": "2026-12-06T21:10:00+00:00"
   },
   {
+   "empresa": "Últimas noticias del Perú y el Mundo | La República",
+   "web": "https://larepublica.pe/",
+   "pais_probable": "Perú",
+   "rasgos": "inversion, principiantes, educacion, asesoria, empresas_b2b, latam, digital",
+   "descripcion": "Últimas noticias del Perú y el Mundo EN VIVO sobre Política, Economía, Sociedad, Deportes, Cultura y más.",
+   "instagram": "https://www.instagram.com/larepublica_pe/",
+   "linkedin": "",
+   "email": "azabache@ac-firma.com, brisa.tello@glr.pe, danay.ruiz.glr@gmail.com",
+   "mexicana": false,
+   "parecido_pilou": 71,
+   "primera_vez": "2026-11-09T22:56:20+00:00",
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
+  },
+  {
    "empresa": "Principales noticias de Colombia y el mundo | La FM",
    "web": "https://www.lafm.com.co/",
    "pais_probable": "Colombia",
@@ -881,7 +895,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Bolsa24: Análisis y Comparativas de brokers para invertir con confianza",
@@ -909,7 +923,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Teia Invest | Educación financiera e inversiones para mujeres en Colombia y LATAM",
@@ -979,7 +993,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-11-28T20:49:05+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Seguros para familias y empresas, fianzas, retiro e inversión | INV",
@@ -1371,7 +1385,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Burcamp",
@@ -1441,7 +1455,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-11-01T18:20:37+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "EbankingNews by Digital Bank LATAM",
@@ -1735,21 +1749,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
-  },
-  {
-   "empresa": "Últimas noticias del Perú y el Mundo | La República",
-   "web": "https://larepublica.pe/",
-   "pais_probable": "Perú",
-   "rasgos": "inversion, principiantes, educacion, latam, digital",
-   "descripcion": "Últimas noticias del Perú y el Mundo EN VIVO sobre Política, Economía, Sociedad, Deportes, Cultura y más.",
-   "instagram": "https://www.instagram.com/larepublica_pe/",
-   "linkedin": "",
-   "email": "azabache@ac-firma.com, brisa.tello@glr.pe, danay.ruiz.glr@gmail.com",
-   "mexicana": false,
-   "parecido_pilou": 53,
-   "primera_vez": "2026-11-09T22:56:20+00:00",
-   "ultima_vez": "2026-11-27T21:53:02+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "ApartadoMex — Finanzas, IA, CETES y SAT para México 2026",
@@ -1805,7 +1805,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-05T21:12:53+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Software de Crédito - Administra tu cartera - Software para Sofom",
@@ -1847,7 +1847,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Información sobre negocios financieros en México",
@@ -1903,7 +1903,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-11-28T20:49:05+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Fondos de Inversión en Monterrey | Planes Planifica Futuro",
@@ -2225,7 +2225,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-02T11:40:07+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Banca Mifel | Sitio Personas",
@@ -2284,6 +2284,20 @@
    "ultima_vez": "2026-12-06T21:10:00+00:00"
   },
   {
+   "empresa": "Crediclub | Ahorro, Inversión y Crédito en México",
+   "web": "https://crediclub.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, educacion, regulada, latam, digital",
+   "descripcion": "Crediclub es una Sofipo regulada en México, con calificación A+ de Moody's y HR Ratings. Obtén crédito para tu negocio, ahorra e invierte con protección de tus ahorros de hasta 25,000 UDIS.",
+   "instagram": "https://www.instagram.com/crediclubmx/",
+   "linkedin": "https://www.linkedin.com/company/crediclub/",
+   "email": "contacto@crediclub.com",
+   "mexicana": true,
+   "parecido_pilou": 53,
+   "primera_vez": "2026-11-09T22:56:20+00:00",
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
+  },
+  {
    "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
    "web": "https://mifinguia.com/",
    "pais_probable": "Colombia",
@@ -2295,7 +2309,7 @@
    "mexicana": false,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Revista Veritas",
@@ -2561,7 +2575,7 @@
    "mexicana": false,
    "parecido_pilou": 47,
    "primera_vez": "2026-11-05T20:32:18+00:00",
-   "ultima_vez": "2026-12-01T03:40:41+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Tu Crédito PRO - México",
@@ -2646,6 +2660,20 @@
    "parecido_pilou": 47,
    "primera_vez": "2026-11-26T22:11:57+00:00",
    "ultima_vez": "2026-12-05T21:12:53+00:00"
+  },
+  {
+   "empresa": "Aprende a Invertir | Educación financiera con Juan David V",
+   "web": "https://www.aprendeainvertir.co/",
+   "pais_probable": "",
+   "rasgos": "inversion, educacion, asesoria, regulada",
+   "descripcion": "Toma el control de tu vida financiera, logra un futuro más libre y próspero. Juan David V.  Gestor de Inversiones Certificado y Educador Financiero #1 en Español.",
+   "instagram": "https://www.instagram.com/aprendeainvertirco/",
+   "linkedin": "",
+   "email": "dnp.works.sl@gmail.com, dpo@cplegalconsulting.com, info@aprendeainvertir.co",
+   "mexicana": false,
+   "parecido_pilou": 47,
+   "primera_vez": "2026-12-08T02:51:46+00:00",
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Securities.io - Investable Science News: Blockchain, AI and Disruptive Technologies",
@@ -2813,7 +2841,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-22T17:55:44+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-08T02:51:46+00:00"
   },
   {
    "empresa": "Inicio - FIMSE Asesoría Patrimonial Independiente S de RL de CV",
@@ -2898,20 +2926,6 @@
    "parecido_pilou": 41,
    "primera_vez": "2026-11-09T22:56:20+00:00",
    "ultima_vez": "2026-11-09T22:56:20+00:00"
-  },
-  {
-   "empresa": "Crediclub | Ahorro, Inversión y Crédito en México",
-   "web": "https://crediclub.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, regulada, latam, digital",
-   "descripcion": "Crediclub es una Sofipo regulada en México, con calificación A+ de Moody's y HR Ratings. Obtén crédito para tu negocio, ahorra e invierte con protección de tus ahorros de hasta 25,000 UDIS.",
-   "instagram": "https://www.instagram.com/crediclubmx/",
-   "linkedin": "https://www.linkedin.com/company/crediclub/",
-   "email": "contacto@crediclub.com",
-   "mexicana": true,
-   "parecido_pilou": 41,
-   "primera_vez": "2026-11-09T22:56:20+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
   },
   {
    "empresa": "Comparador de productos bancarios | HelpMyCash",
