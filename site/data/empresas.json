@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T03:59:39+00:00",
+ "actualizado": "2026-12-11T06:29:15+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -140,6 +140,20 @@
    "parecido_pilou": 82,
    "primera_vez": "2026-11-11T20:05:00+00:00",
    "ultima_vez": "2026-12-02T11:40:07+00:00"
+  },
+  {
+   "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
+   "web": "https://www.unotv.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, mujeres, principiantes, asesoria, empresas_b2b, regulada, latam, digital",
+   "descripcion": "Noticias de hoy y última hora en México y el mundo: temas nacionales, políticos, espectáculos, cultura, finanzas y deportes. Infórmate en Uno TV.",
+   "instagram": "https://www.instagram.com/unotv_",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 82,
+   "primera_vez": "2026-11-25T22:13:18+00:00",
+   "ultima_vez": "2026-12-11T06:29:15+00:00"
   },
   {
    "empresa": "Finantres México | Compara bancos, brokers e inversión",
@@ -812,20 +826,6 @@
    "parecido_pilou": 71,
    "primera_vez": "2026-10-18T16:27:03+00:00",
    "ultima_vez": "2026-12-03T15:44:10+00:00"
-  },
-  {
-   "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
-   "web": "https://www.unotv.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, mujeres, asesoria, empresas_b2b, regulada, latam, digital",
-   "descripcion": "Noticias de hoy y última hora en México y el mundo: temas nacionales, políticos, espectáculos, cultura, finanzas y deportes. Infórmate en Uno TV.",
-   "instagram": "https://www.instagram.com/unotv_",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 71,
-   "primera_vez": "2026-11-25T22:13:18+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
   },
   {
    "empresa": "RapiCredit — Créditos en línea",
@@ -1735,7 +1735,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-06T21:10:00+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-11T06:29:15+00:00"
   },
   {
    "empresa": "Kuspit | Inversión para principiantes y expertos",
@@ -2564,18 +2564,18 @@
    "ultima_vez": "2026-11-03T20:01:35+00:00"
   },
   {
-   "empresa": "CréditoLab — Elige tu país",
+   "empresa": "Comparador de préstamos online por país | CréditoLab",
    "web": "https://creditolab.com/",
    "pais_probable": "Colombia",
-   "rasgos": "inversion, mujeres, latam, digital",
-   "descripcion": "Selecciona tu país para comparar las mejores financieras y préstamos online disponibles en España, México, Colombia, Perú, Rumanía, Chile y Argentina.",
+   "rasgos": "inversion, asesoria, regulada, latam, digital",
+   "descripcion": "Comparador de préstamos online con secciones para España, México, Colombia, Perú, Rumanía, Chile y Argentina. No prestamos dinero y cobramos comisión.",
    "instagram": "",
    "linkedin": "",
    "email": "avalonsuport@gmail.com",
-   "mexicana": false,
+   "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-11-05T20:32:18+00:00",
-   "ultima_vez": "2026-11-05T20:32:18+00:00"
+   "ultima_vez": "2026-12-11T06:29:15+00:00"
   },
   {
    "empresa": "Cámara Argentina Fintech",
