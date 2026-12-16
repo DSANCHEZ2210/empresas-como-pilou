@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T06:24:50+00:00",
+ "actualizado": "2026-12-16T21:35:57+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -3136,6 +3136,20 @@
    "parecido_pilou": 41,
    "primera_vez": "2026-12-03T15:44:10+00:00",
    "ultima_vez": "2026-12-03T15:44:10+00:00"
+  },
+  {
+   "empresa": "The Latest Technology Product Reviews, News, Tips, and Deals | PCMag",
+   "web": "https://www.pcmag.com/",
+   "pais_probable": "",
+   "rasgos": "inversion, mujeres, digital",
+   "descripcion": "PCMag is your complete guide to computers, peripherals and upgrades. We test and review tech products and services, report technology news and trends, and provide shopping advice with price comparisons.",
+   "instagram": "https://instagram.com/pcmag/",
+   "linkedin": "",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 41,
+   "primera_vez": "2026-12-16T21:35:57+00:00",
+   "ultima_vez": "2026-12-16T21:35:57+00:00"
   }
  ]
 }
