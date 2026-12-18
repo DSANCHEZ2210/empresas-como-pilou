@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:16:14+00:00",
+ "actualizado": "2026-12-18T18:01:50+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -55,7 +55,7 @@
    "mexicana": false,
    "parecido_pilou": 82,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Finantres: Aprende a invertir bien y compara plataformas",
@@ -97,7 +97,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -153,21 +153,21 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Inicio | Morado",
    "web": "https://www.moradocolombia.com/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Morado ofrece soluciones de crédito flexibles y estratégicas para impulsar negocios, además de productos de belleza y financiamiento para emprendedoras en América Latina.",
+   "descripcion": "En Morado, creemos en el poder de las oportunidades. Nuestra misión es brindar acceso a soluciones financieras ágiles y flexibles que impulsen el crecimiento de emprendedores y negocios en Colombia y Latinoamérica.",
    "instagram": "https://www.instagram.com/moradocolombia/",
    "linkedin": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://co.linkedin.com/company/moradoweb&ved=2ahUKEwjvoc_VibqLAxUpRTABHT2iALwQFnoECAkQAQ&usg=AOvVaw3dE0oCYMWsMrcbtNFfbn9g",
    "email": "contacto@morado.app",
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-16T06:24:50+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -293,7 +293,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-15T10:40:29+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
@@ -307,7 +307,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
@@ -321,7 +321,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-16T06:24:50+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "DeDinero",
@@ -363,7 +363,35 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-27T21:53:02+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
+  },
+  {
+   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
+   "web": "https://www.bbva.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
+   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-10-17T16:13:21+00:00",
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
+  },
+  {
+   "empresa": "Capitaliza: aprende a invertir en el Perú",
+   "web": "https://capitaliza.lat/",
+   "pais_probable": "Perú",
+   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "Aprende a invertir en el Perú: acciones de la Bolsa de Lima, ETF, fondos y depósitos explicados en simple, con datos reales, calculadoras y guías verificadas.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "hola@capitaliza.lat",
+   "mexicana": false,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-12-18T18:01:50+00:00",
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
@@ -475,7 +503,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Microwd - Nicaragua",
@@ -489,7 +517,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Escuela profesional de traders - NovatosTrading Club",
@@ -783,7 +811,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Software Fortia para la automatización de RRHH en grandes empresas",
@@ -867,7 +895,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Seguros para familias y empresas, fianzas, retiro e inversión | INV",
@@ -882,6 +910,20 @@
    "parecido_pilou": 71,
    "primera_vez": "2026-10-19T19:09:32+00:00",
    "ultima_vez": "2026-12-17T18:16:14+00:00"
+  },
+  {
+   "empresa": "DineroenImagen",
+   "web": "https://www.dineroenimagen.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, mujeres, educacion, asesoria, latam, digital",
+   "descripcion": "Dinero en Imagen te da noticias sobre economía, finanzas personales, negocios, tecnología, compra de autos, divisas, precio del dólar, análisis financieros y de mercado",
+   "instagram": "https://www.instagram.com/dineroenimagen/",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 71,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Startups Argentina — Startup directory and jobs",
@@ -923,7 +965,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Teia Invest | Educación financiera e inversiones para mujeres en Colombia y LATAM",
@@ -993,7 +1035,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "MEMIVI – Mejorando mi vida",
@@ -1231,35 +1273,35 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-16T06:24:50+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
+  },
+  {
+   "empresa": "Crediclub | Ahorro, Inversión y Crédito en México",
+   "web": "https://crediclub.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, educacion, asesoria, regulada, latam, digital",
+   "descripcion": "Crediclub es una Sofipo regulada en México, con calificación A+ de Moody's y HR Ratings. Obtén crédito para tu negocio, ahorra e invierte con protección de tus ahorros de hasta 25,000 UDIS.",
+   "instagram": "https://www.instagram.com/crediclubmx/",
+   "linkedin": "https://www.linkedin.com/company/crediclub/",
+   "email": "contacto@crediclub.com",
+   "mexicana": true,
+   "parecido_pilou": 65,
+   "primera_vez": "2026-11-09T22:56:20+00:00",
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
    "web": "https://www.las2orillas.co/",
    "pais_probable": "Colombia",
-   "rasgos": "inversion, mujeres, educacion, empresas_b2b, latam, digital",
+   "rasgos": "inversion, ahorro, mujeres, empresas_b2b, latam, digital",
    "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
    "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
    "linkedin": "https://www.linkedin.com/company/las2orillasco/",
    "email": "",
    "mexicana": false,
-   "parecido_pilou": 65,
-   "primera_vez": "2026-12-04T21:28:08+00:00",
-   "ultima_vez": "2026-12-16T06:24:50+00:00"
-  },
-  {
-   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
-   "web": "https://www.bbva.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, educacion, asesoria, latam, digital",
-   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
    "parecido_pilou": 59,
-   "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "primera_vez": "2026-12-04T21:28:08+00:00",
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "FinTech in Mexico — Inteligencia FinTech México",
@@ -1371,7 +1413,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Finanzas Transparentes | Finsus",
@@ -1385,7 +1427,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-15T10:40:29+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Burcamp",
@@ -1735,7 +1777,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-12T06:26:18+00:00",
-   "ultima_vez": "2026-12-15T10:40:29+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Marketb2b - es un marketplace B2B de productos industriales y de consumo",
@@ -1777,21 +1819,21 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-17T18:16:14+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Kuspit | Inversión para principiantes y expertos",
-   "web": "https://kuspit.com/",
+   "web": "https://www.kuspit.com/",
    "pais_probable": "México",
-   "rasgos": "inversion, principiantes, asesoria, latam, digital",
+   "rasgos": "inversion, ahorro, principiantes, asesoria, latam, digital",
    "descripcion": "Invierte desde México en Acciones de todo el mundo, CETES, ETF's y más con la comisión más baja del mercado.",
    "instagram": "",
    "linkedin": "",
    "email": "",
    "mexicana": true,
-   "parecido_pilou": 53,
+   "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-16T06:24:50+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "ApartadoMex — Finanzas, IA, CETES y SAT para México 2026",
@@ -1805,7 +1847,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-15T10:40:29+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Préstamos Personales en Línea Finan.mx - Créditos Confiables",
@@ -1819,7 +1861,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-15T10:40:29+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "7 Mejores - Comparativas para elegir con acierto",
@@ -1836,20 +1878,6 @@
    "ultima_vez": "2026-11-10T20:21:49+00:00"
   },
   {
-   "empresa": "DineroenImagen",
-   "web": "https://www.dineroenimagen.com/",
-   "pais_probable": "México",
-   "rasgos": "mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Dinero en Imagen te da noticias sobre economía, finanzas personales, negocios, tecnología, compra de autos, divisas, precio del dólar, análisis financieros y de mercado",
-   "instagram": "https://www.instagram.com/dineroenimagen/",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 53,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-12T06:26:18+00:00"
-  },
-  {
    "empresa": "Software de Crédito - Administra tu cartera - Software para Sofom",
    "web": "https://softcredito.com.mx/",
    "pais_probable": "",
@@ -1861,7 +1889,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Diario de Trading con IA para Traders | Awake Trader | Awake Trader",
@@ -1889,7 +1917,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Información sobre negocios financieros en México",
@@ -2057,7 +2085,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-30T18:29:50+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Pagoralia · Cobranza recurrente automatizada para empresas de servicios",
@@ -2253,7 +2281,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-11-26T22:11:57+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Finxard | Plataforma de Inversión y Análisis Bursátil en Colombia",
@@ -2312,20 +2340,6 @@
    "ultima_vez": "2026-12-06T21:10:00+00:00"
   },
   {
-   "empresa": "Crediclub | Ahorro, Inversión y Crédito en México",
-   "web": "https://crediclub.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, educacion, regulada, latam, digital",
-   "descripcion": "Crediclub es una Sofipo regulada en México, con calificación A+ de Moody's y HR Ratings. Obtén crédito para tu negocio, ahorra e invierte con protección de tus ahorros de hasta 25,000 UDIS.",
-   "instagram": "https://www.instagram.com/crediclubmx/",
-   "linkedin": "https://www.linkedin.com/company/crediclub/",
-   "email": "contacto@crediclub.com",
-   "mexicana": true,
-   "parecido_pilou": 53,
-   "primera_vez": "2026-11-09T22:56:20+00:00",
-   "ultima_vez": "2026-12-08T02:51:46+00:00"
-  },
-  {
    "empresa": "Consejero Empresarial — Inteligencia fiscal, legal y contable para tu despacho | Consejero Empresarial",
    "web": "https://coem.mx/",
    "pais_probable": "México",
@@ -2351,7 +2365,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "Home - Revista Pro León",
@@ -3037,7 +3051,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-13T20:25:13+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-18T18:01:50+00:00"
   },
   {
    "empresa": "The Decision Intelligence Platform - Own The Decision Layer",
