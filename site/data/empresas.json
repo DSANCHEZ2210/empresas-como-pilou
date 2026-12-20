@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T17:30:44+00:00",
+ "actualizado": "2026-12-20T17:43:37+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -55,7 +55,7 @@
    "mexicana": false,
    "parecido_pilou": 82,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Finantres: Aprende a invertir bien y compara plataformas",
@@ -97,7 +97,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -153,7 +153,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-12-19T17:30:44+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Finantres México | Compara bancos, brokers e inversión",
@@ -174,14 +174,14 @@
    "web": "https://www.moradocolombia.com/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Morado ofrece soluciones de crédito flexibles y estratégicas para impulsar negocios, además de productos de belleza y financiamiento para emprendedoras en América Latina.",
+   "descripcion": "En Morado, creemos en el poder de las oportunidades. Nuestra misión es brindar acceso a soluciones financieras ágiles y flexibles que impulsen el crecimiento de emprendedores y negocios en Colombia y Latinoamérica.",
    "instagram": "https://www.instagram.com/moradocolombia/",
    "linkedin": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://co.linkedin.com/company/moradoweb&ved=2ahUKEwjvoc_VibqLAxUpRTABHT2iALwQFnoECAkQAQ&usg=AOvVaw3dE0oCYMWsMrcbtNFfbn9g",
    "email": "contacto@morado.app",
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -209,7 +209,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Bolsa de Chile | IPSA en Tiempo Real | Portal #1 de Inversiones",
@@ -307,7 +307,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
@@ -391,7 +391,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-12-18T18:01:50+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
@@ -503,7 +503,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Microwd - Nicaragua",
@@ -895,7 +895,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Seguros para familias y empresas, fianzas, retiro e inversión | INV",
@@ -912,18 +912,18 @@
    "ultima_vez": "2026-12-17T18:16:14+00:00"
   },
   {
-   "empresa": "DineroenImagen",
-   "web": "https://www.dineroenimagen.com/",
+   "empresa": "Inteligencia e Independencia del Sistema Financiero Mexicano",
+   "web": "https://www.raisket.mx/",
    "pais_probable": "México",
-   "rasgos": "inversion, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Dinero en Imagen te da noticias sobre economía, finanzas personales, negocios, tecnología, compra de autos, divisas, precio del dólar, análisis financieros y de mercado",
-   "instagram": "https://www.instagram.com/dineroenimagen/",
+   "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, regulada, latam, digital",
+   "descripcion": "Benchmarks independientes de Salud Financiera CNBV (ICAP, NICAP, IMOR, ROE), cuentas de rendimiento, tarjetas de crédito e inversiones en México. Datos oficiales de CNBV, Banxico y CONDUSEF.",
+   "instagram": "",
    "linkedin": "",
-   "email": "",
+   "email": "info@raisket.mx",
    "mexicana": true,
    "parecido_pilou": 71,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "primera_vez": "2026-12-20T17:43:37+00:00",
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
@@ -937,7 +937,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Startups Argentina — Startup directory and jobs",
@@ -951,7 +951,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Bolsa24: Análisis y Comparativas de brokers para invertir con confianza",
@@ -979,7 +979,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Teia Invest | Educación financiera e inversiones para mujeres en Colombia y LATAM",
@@ -1007,7 +1007,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Mujer Emprende",
@@ -1301,13 +1301,13 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-11-09T22:56:20+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
    "web": "https://www.las2orillas.co/",
    "pais_probable": "Colombia",
-   "rasgos": "inversion, ahorro, mujeres, empresas_b2b, latam, digital",
+   "rasgos": "inversion, mujeres, asesoria, latam, digital",
    "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
    "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
    "linkedin": "https://www.linkedin.com/company/las2orillasco/",
@@ -1315,7 +1315,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-04T21:28:08+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "FinTech in Mexico — Inteligencia FinTech México",
@@ -1427,7 +1427,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Finanzas Transparentes | Finsus",
@@ -1483,7 +1483,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Microsip – El ERP hecho para tu empresa ¡Maximiza el potencial!",
@@ -1809,17 +1809,31 @@
   },
   {
    "empresa": "Kuspit | Inversión para principiantes y expertos",
-   "web": "https://kuspit.com/",
+   "web": "https://www.kuspit.com/",
    "pais_probable": "México",
-   "rasgos": "inversion, principiantes, asesoria, latam, digital",
+   "rasgos": "inversion, ahorro, principiantes, asesoria, latam, digital",
    "descripcion": "Invierte desde México en Acciones de todo el mundo, CETES, ETF's y más con la comisión más baja del mercado.",
    "instagram": "",
    "linkedin": "",
    "email": "",
    "mexicana": true,
+   "parecido_pilou": 59,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
+  },
+  {
+   "empresa": "DineroenImagen",
+   "web": "https://www.dineroenimagen.com/",
+   "pais_probable": "México",
+   "rasgos": "mujeres, educacion, asesoria, latam, digital",
+   "descripcion": "Dinero en Imagen te da noticias sobre economía, finanzas personales, negocios, tecnología, compra de autos, divisas, precio del dólar, análisis financieros y de mercado",
+   "instagram": "https://www.instagram.com/dineroenimagen/",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "ApartadoMex — Finanzas, IA, CETES y SAT para México 2026",
@@ -1833,7 +1847,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Préstamos Personales en Línea Finan.mx - Créditos Confiables",
@@ -2071,7 +2085,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-30T18:29:50+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Pagoralia · Cobranza recurrente automatizada para empresas de servicios",
@@ -2267,7 +2281,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-11-26T22:11:57+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Finxard | Plataforma de Inversión y Análisis Bursátil en Colombia",
@@ -2379,7 +2393,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Home - Revista Pro León",
@@ -2799,7 +2813,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-05T20:32:18+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Securities.io - Investable Science News: Blockchain, AI and Disruptive Technologies",
@@ -2869,7 +2883,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-15T10:40:29+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "Home - GBM",
@@ -3065,7 +3079,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-13T20:25:13+00:00",
-   "ultima_vez": "2026-12-18T18:01:50+00:00"
+   "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
    "empresa": "The Decision Intelligence Platform - Own The Decision Layer",
