@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T19:30:12+00:00",
+ "actualizado": "2026-12-25T19:15:47+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -55,7 +55,7 @@
    "mexicana": false,
    "parecido_pilou": 82,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Finantres: Aprende a invertir bien y compara plataformas",
@@ -97,7 +97,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -156,6 +156,20 @@
    "ultima_vez": "2026-12-23T19:31:39+00:00"
   },
   {
+   "empresa": "Banco Nacional de México: Tarjetas, Seguros y Más | Banamex",
+   "web": "https://www.banamex.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, empresas_b2b, latam, digital",
+   "descripcion": "Banamex, el Banco Nacional de México: tarjetas de crédito, cuentas de débito, seguros, crédito hipotecario e inversiones. ¡Aquí, para ti, siempre!",
+   "instagram": "https://www.instagram.com/banamex",
+   "linkedin": "https://www.linkedin.com/company/banamex",
+   "email": "asesoria@condusef.gob.mx, une@banamex.com, unebanamex@banamex.com",
+   "mexicana": true,
+   "parecido_pilou": 82,
+   "primera_vez": "2026-12-25T19:15:47+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
+  },
+  {
    "empresa": "Finantres México | Compara bancos, brokers e inversión",
    "web": "https://finantres.mx/",
    "pais_probable": "México",
@@ -167,21 +181,21 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Inicio | Morado",
    "web": "https://www.moradocolombia.com/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Morado ofrece soluciones de crédito flexibles y estratégicas para impulsar negocios, además de productos de belleza y financiamiento para emprendedoras en América Latina.",
+   "descripcion": "En Morado, creemos en el poder de las oportunidades. Nuestra misión es brindar acceso a soluciones financieras ágiles y flexibles que impulsen el crecimiento de emprendedores y negocios en Colombia y Latinoamérica.",
    "instagram": "https://www.instagram.com/moradocolombia/",
    "linkedin": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://co.linkedin.com/company/moradoweb&ved=2ahUKEwjvoc_VibqLAxUpRTABHT2iALwQFnoECAkQAQ&usg=AOvVaw3dE0oCYMWsMrcbtNFfbn9g",
    "email": "contacto@morado.app",
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -307,7 +321,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Asesor Financiero Certificado AMIB en México | Asesores Inversión",
@@ -335,7 +349,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "DeDinero",
@@ -378,20 +392,6 @@
    "parecido_pilou": 76,
    "primera_vez": "2026-12-18T18:01:50+00:00",
    "ultima_vez": "2026-12-20T17:43:37+00:00"
-  },
-  {
-   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
-   "web": "https://www.bbva.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 76,
-   "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
   },
   {
    "empresa": "FinanMercado México: mercados, trading y brókers",
@@ -643,7 +643,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Asesores Financieros en México | Retiro, Inversión y Seguros | EB Consulting",
@@ -895,7 +895,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Seguros para familias y empresas, fianzas, retiro e inversión | INV",
@@ -909,7 +909,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Inteligencia e Independencia del Sistema Financiero Mexicano",
@@ -940,6 +940,20 @@
    "ultima_vez": "2026-12-22T19:52:21+00:00"
   },
   {
+   "empresa": "Flip Inversiones",
+   "web": "https://flipinversiones.com/",
+   "pais_probable": "",
+   "rasgos": "inversion, ahorro, principiantes, educacion, asesoria, regulada, digital",
+   "descripcion": "Con Flip, de un clic, inviertes en las mejores empresas de EE.UU. mediante ETFs simples y de bajo costo. Fondos mutuos regulados por la SMV.",
+   "instagram": "https://www.instagram.com/flipinversiones",
+   "linkedin": "https://www.linkedin.com/company/flip-inversiones/",
+   "email": "contacto@flipinversiones.com",
+   "mexicana": false,
+   "parecido_pilou": 71,
+   "primera_vez": "2026-12-25T19:15:47+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
+  },
+  {
    "empresa": "Crédito empresarial, divisas e inversión | Kapital",
    "web": "https://kapital.com/",
    "pais_probable": "México",
@@ -965,7 +979,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Bolsa24: Análisis y Comparativas de brokers para invertir con confianza",
@@ -993,7 +1007,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Teia Invest | Educación financiera e inversiones para mujeres en Colombia y LATAM",
@@ -1021,7 +1035,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Mujer Emprende",
@@ -1063,7 +1077,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "MEMIVI – Mejorando mi vida",
@@ -1301,7 +1315,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Crediclub | Ahorro, Inversión y Crédito en México",
@@ -1315,7 +1329,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-11-09T22:56:20+00:00",
-   "ultima_vez": "2026-12-22T19:52:21+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Comunidad de Asesores Independientes | Smart Capital",
@@ -1329,21 +1343,21 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-12-23T19:31:39+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
-   "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
-   "web": "https://www.las2orillas.co/",
-   "pais_probable": "Colombia",
-   "rasgos": "inversion, mujeres, asesoria, latam, digital",
-   "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
-   "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
-   "linkedin": "https://www.linkedin.com/company/las2orillasco/",
+   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
+   "web": "https://www.bbva.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, educacion, asesoria, latam, digital",
+   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
+   "instagram": "",
+   "linkedin": "",
    "email": "",
-   "mexicana": false,
+   "mexicana": true,
    "parecido_pilou": 59,
-   "primera_vez": "2026-12-04T21:28:08+00:00",
-   "ultima_vez": "2026-12-20T17:43:37+00:00"
+   "primera_vez": "2026-10-17T16:13:21+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "FinTech in Mexico — Inteligencia FinTech México",
@@ -1406,14 +1420,14 @@
    "web": "https://flink.co/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, latam",
-   "descripcion": "En FLINK, nos enorgullecemos de contar con un equipo altamente experimentado en el desarrollo y crecimiento empresarial, el venture capital y la banca de inversión.",
+   "descripcion": "En FLINK, nos enorgullecemos de contar con un equipo altamente experimentado en el desarrollo y crecimiento empresarial, el venture capital y la banca de inversión. Estamos aquí para guiar tu empresa hacia el éxito con nuestra experiencia y dedicación.",
    "instagram": "",
    "linkedin": "https://www.linkedin.com/company/flink-co/",
    "email": "info@flink.co",
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Franco Martini",
@@ -1469,7 +1483,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-22T19:52:21+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Burcamp",
@@ -1511,7 +1525,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Microsip – El ERP hecho para tu empresa ¡Maximiza el potencial!",
@@ -1833,7 +1847,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-17T18:16:14+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Kuspit | Inversión para principiantes y expertos",
@@ -1847,7 +1861,21 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-22T19:52:21+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
+  },
+  {
+   "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
+   "web": "https://mifinguia.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, principiantes, educacion, latam, digital",
+   "descripcion": "Compara cuentas bancarias y seguros con fuentes oficiales. Guías para Perú, México y Colombia, directorio financiero y calculadoras en español.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 59,
+   "primera_vez": "2026-10-16T14:12:38+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "DineroenImagen",
@@ -1917,7 +1945,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Diario de Trading con IA para Traders | Awake Trader | Awake Trader",
@@ -2104,16 +2132,16 @@
   {
    "empresa": "Moneda: AI Stock Research and Investing App, Free to Start",
    "web": "https://moneda.com/",
-   "pais_probable": "Chile",
+   "pais_probable": "México",
    "rasgos": "inversion, principiantes, educacion, latam, digital",
    "descripcion": "Moneda AI researches stocks, ETFs, commodities and crypto with live market data, helps you build and track a portfolio, and lets you invest in the same app. Free to start.",
    "instagram": "",
    "linkedin": "https://www.linkedin.com/company/moneda-com/",
    "email": "hello@moneda.com",
-   "mexicana": false,
+   "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-30T18:29:50+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Pagoralia · Cobranza recurrente automatizada para empresas de servicios",
@@ -2340,20 +2368,6 @@
    "ultima_vez": "2026-12-01T03:40:41+00:00"
   },
   {
-   "empresa": "Free Financial Guidance Advice for Women: Get Trusted Help",
-   "web": "https://www.savvyladies.org/",
-   "pais_probable": "México",
-   "rasgos": "mujeres, educacion, asesoria, latam, digital",
-   "descripcion": "Savvy Ladies empowers women with trusted financial education. Access our Free Financial Helpline for women for free financial guidance advice for women.",
-   "instagram": "https://www.instagram.com/savvyladies/",
-   "linkedin": "https://www.linkedin.com/company/savvy-ladies",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 53,
-   "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
-  },
-  {
    "empresa": "MPF Invest – Transforma tu futuro financiero",
    "web": "https://www.mpfinvest.com/",
    "pais_probable": "Colombia",
@@ -2396,6 +2410,20 @@
    "ultima_vez": "2026-12-23T19:31:39+00:00"
   },
   {
+   "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
+   "web": "https://www.las2orillas.co/",
+   "pais_probable": "Colombia",
+   "rasgos": "inversion, mujeres, latam, digital",
+   "descripcion": "historias reales, desde todas las miradas y todos los rincones. Cobertura periodística de alto nivel",
+   "instagram": "https://www.instagram.com/las2orillasrevista?igsh=MXQ3MHM1eWkyY2NmMw==",
+   "linkedin": "https://www.linkedin.com/company/las2orillasco/",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 47,
+   "primera_vez": "2026-12-04T21:28:08+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
+  },
+  {
    "empresa": "Marketb2b - es un marketplace B2B de productos industriales y de consumo",
    "web": "https://marketb2b.mx/",
    "pais_probable": "México",
@@ -2407,20 +2435,6 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
-  },
-  {
-   "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
-   "web": "https://mifinguia.com/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, educacion, latam, digital",
-   "descripcion": "Compara cuentas bancarias y seguros con fuentes oficiales. Guías para Perú, México y Colombia, directorio financiero y calculadoras en español.",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 47,
-   "primera_vez": "2026-10-16T14:12:38+00:00",
    "ultima_vez": "2026-12-24T19:30:12+00:00"
   },
   {
@@ -2855,7 +2869,21 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-12-22T19:52:21+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
+  },
+  {
+   "empresa": "Free Financial Guidance Advice for Women: Get Trusted Help",
+   "web": "https://www.savvyladies.org/",
+   "pais_probable": "México",
+   "rasgos": "mujeres, educacion, latam, digital",
+   "descripcion": "Savvy Ladies empowers women with trusted financial education. Access our Free Financial Helpline for women for free financial guidance advice for women.",
+   "instagram": "https://www.instagram.com/savvyladies/",
+   "linkedin": "https://www.linkedin.com/company/savvy-ladies",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 41,
+   "primera_vez": "2026-11-12T20:43:33+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Compare Online Loans by Country | CréditoLab",
@@ -2869,7 +2897,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-05T20:32:18+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Securities.io - Investable Science News: Blockchain, AI and Disruptive Technologies",
@@ -3051,7 +3079,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "La plataforma de Employee Engagement y RRHH | GOintegro",
@@ -3093,7 +3121,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-08T18:18:03+00:00",
-   "ultima_vez": "2026-12-23T19:31:39+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Women's World Banking: Empowering Women Through Financial Inclusion",
@@ -3135,7 +3163,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-13T20:25:13+00:00",
-   "ultima_vez": "2026-12-20T17:43:37+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "The Decision Intelligence Platform - Own The Decision Layer",
@@ -3247,7 +3275,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-12-03T15:44:10+00:00",
-   "ultima_vez": "2026-12-24T19:30:12+00:00"
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   },
   {
    "empresa": "Inicio | Ayuda Fintual México",
@@ -3304,6 +3332,20 @@
    "parecido_pilou": 41,
    "primera_vez": "2026-12-24T19:30:12+00:00",
    "ultima_vez": "2026-12-24T19:30:12+00:00"
+  },
+  {
+   "empresa": "Inicio | EL CEO",
+   "web": "https://elceo.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, mujeres, latam",
+   "descripcion": "Noticias de negocios, mercados, economía, tecnología y política, la información oportuna para líderes y tomadores de decisiones.",
+   "instagram": "https://www.instagram.com/elceo__",
+   "linkedin": "https://www.linkedin.com/company/el-ceo",
+   "email": "contacto@elceo.com",
+   "mexicana": true,
+   "parecido_pilou": 41,
+   "primera_vez": "2026-12-25T19:15:47+00:00",
+   "ultima_vez": "2026-12-25T19:15:47+00:00"
   }
  ]
 }
