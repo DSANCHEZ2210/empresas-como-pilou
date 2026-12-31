@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T23:08:00+00:00",
+ "actualizado": "2026-12-31T20:28:54+00:00",
  "empresas": [
   {
    "empresa": "Mujeres y Dinero | educación financiera",
@@ -55,7 +55,7 @@
    "mexicana": false,
    "parecido_pilou": 82,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Metafinanciera — Crédito grupal para mujeres emprendedoras en México",
@@ -83,7 +83,7 @@
    "mexicana": true,
    "parecido_pilou": 82,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-25T19:15:47+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Plata | Inversiones",
@@ -181,7 +181,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Inicio | Morado",
@@ -195,7 +195,7 @@
    "mexicana": false,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-25T19:15:47+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "ComparaBancaPerú: Compara Tasas Plazo Fijo, Ahorro y CTS 2026",
@@ -335,7 +335,7 @@
    "mexicana": true,
    "parecido_pilou": 76,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Invertir es así de simple, tus inversiones reguladas - Fintual",
@@ -394,6 +394,34 @@
    "ultima_vez": "2026-12-20T17:43:37+00:00"
   },
   {
+   "empresa": "Fundación Mujeres",
+   "web": "https://fundacionmujeres.es/",
+   "pais_probable": "",
+   "rasgos": "inversion, mujeres, principiantes, educacion, asesoria, digital",
+   "descripcion": "Fundación Mujeres impulsa la igualdad de género y los derechos de las mujeres con proyectos, formación y recursos. Conoce nuestro trabajo y cómo participar.",
+   "instagram": "",
+   "linkedin": "https://www.linkedin.com/company/fundaci-n-mujeres/",
+   "email": "mujeres@fundacionmujeres.es",
+   "mexicana": false,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-12-23T19:31:39+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
+  },
+  {
+   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
+   "web": "https://www.bbva.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, mujeres, educacion, asesoria, latam, digital",
+   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 76,
+   "primera_vez": "2026-10-17T16:13:21+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
+  },
+  {
    "empresa": "Inversiones24: Tu Portal de Confianza para Invertir desde Latinoamérica",
    "web": "https://www.inversiones24.com/",
    "pais_probable": "España",
@@ -419,7 +447,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-27T21:53:02+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Últimas Noticias de hoy en México y el mundo en vivo - UnoTV",
@@ -461,7 +489,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-08T02:51:46+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Asesoría Financiera para Mujeres en México | Eunik",
@@ -545,7 +573,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Escuela profesional de traders - NovatosTrading Club",
@@ -615,7 +643,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-27T18:39:08+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Revista Emprendedores | Portada",
@@ -643,7 +671,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Asesores Financieros en México | Retiro, Inversión y Seguros | EB Consulting",
@@ -685,7 +713,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-04T20:22:01+00:00",
-   "ultima_vez": "2026-12-16T06:24:50+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Mejor Broker de Bolsa – Análisis, revisión y opinión de brokers",
@@ -741,7 +769,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-11-10T20:21:49+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Noticias de Finanzas - ABC.es",
@@ -811,7 +839,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Homepage - Mundo Ejecutivo Nuevo Leon",
@@ -853,7 +881,7 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-12-06T21:10:00+00:00",
-   "ultima_vez": "2026-12-06T21:10:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Últimas noticias del Perú y el Mundo | La República",
@@ -881,7 +909,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-11-24T00:40:30+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Seguros para familias y empresas, fianzas, retiro e inversión | INV",
@@ -895,7 +923,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Inteligencia e Independencia del Sistema Financiero Mexicano",
@@ -909,7 +937,7 @@
    "mexicana": true,
    "parecido_pilou": 71,
    "primera_vez": "2026-12-20T17:43:37+00:00",
-   "ultima_vez": "2026-12-20T17:43:37+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Banco digital para empresas | Covalto",
@@ -937,21 +965,21 @@
    "mexicana": false,
    "parecido_pilou": 71,
    "primera_vez": "2026-12-25T19:15:47+00:00",
-   "ultima_vez": "2026-12-25T19:15:47+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
-   "empresa": "Fundación Mujeres",
-   "web": "https://fundacionmujeres.es/",
-   "pais_probable": "Argentina",
-   "rasgos": "inversion, ahorro, mujeres, educacion, empresas_b2b, latam, digital",
-   "descripcion": "Fundación Mujeres impulsa la igualdad de género y los derechos de las mujeres con proyectos, formación y recursos. Conoce nuestro trabajo y cómo participar.",
+   "empresa": "50 Calculadoras Financieras Chile 2026 — Gratis | FinClaro",
+   "web": "https://finclaro.cl/",
+   "pais_probable": "Chile",
+   "rasgos": "inversion, ahorro, principiantes, asesoria, empresas_b2b, regulada, latam, digital",
+   "descripcion": "50 calculadoras financieras para Chile: sueldo líquido, crédito hipotecario, finiquito, inversiones, jubilación y UF. Datos oficiales 2026, sin registro.",
    "instagram": "",
    "linkedin": "",
-   "email": "mujeres@fundacionmujeres.es",
+   "email": "",
    "mexicana": false,
    "parecido_pilou": 71,
-   "primera_vez": "2026-12-23T19:31:39+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "primera_vez": "2026-12-31T20:28:54+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Finantres | Compara productos financieros en España",
@@ -966,20 +994,6 @@
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:17:50+00:00",
    "ultima_vez": "2026-12-29T20:41:51+00:00"
-  },
-  {
-   "empresa": "Te acompañamos en cada paso para lograr lo que te propongas | BBVA México",
-   "web": "https://www.bbva.mx/",
-   "pais_probable": "México",
-   "rasgos": "inversion, ahorro, educacion, asesoria, empresas_b2b, latam, digital",
-   "descripcion": "Vamos contigo en cada decisión. Inicia con una cuenta y accede a más soluciones financieras, desde ahorro hasta un crédito de auto ¿Avanzamos?",
-   "instagram": "",
-   "linkedin": "",
-   "email": "",
-   "mexicana": true,
-   "parecido_pilou": 65,
-   "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
   },
   {
    "empresa": "Crédito empresarial, divisas e inversión | Kapital",
@@ -1004,10 +1018,10 @@
    "instagram": "",
    "linkedin": "",
    "email": "",
-   "mexicana": false,
+   "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-26T19:06:00+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Bolsa24: Análisis y Comparativas de brokers para invertir con confianza",
@@ -1035,7 +1049,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Teia Invest | Educación financiera e inversiones para mujeres en Colombia y LATAM",
@@ -1049,7 +1063,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-13T05:08:39+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Inicio | Préstamos seguros para emprendedoras",
@@ -1063,7 +1077,7 @@
    "mexicana": false,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Mujer Emprende",
@@ -1105,7 +1119,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "MEMIVI – Mejorando mi vida",
@@ -1371,7 +1385,7 @@
    "mexicana": true,
    "parecido_pilou": 65,
    "primera_vez": "2026-12-23T19:31:39+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Banco de ahorro e inversión | EBN Banco",
@@ -1414,6 +1428,20 @@
    "parecido_pilou": 65,
    "primera_vez": "2026-12-30T23:08:00+00:00",
    "ultima_vez": "2026-12-30T23:08:00+00:00"
+  },
+  {
+   "empresa": "Plataforma de Análisis para el Desarrollo (PAD) - PNUD México",
+   "web": "https://pad.undp.org.mx/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, mujeres, educacion, latam, digital",
+   "descripcion": "Espacio público con herramientas digitales para la consulta y análisis de datos, el aprendizaje y capacitación en línea, y la toma de decisiones basada en evidencia en torno a temáticas del desarrollo.",
+   "instagram": "https://www.instagram.com/pnudmx/",
+   "linkedin": "",
+   "email": "",
+   "mexicana": true,
+   "parecido_pilou": 65,
+   "primera_vez": "2026-12-31T20:28:54+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "FinTech in Mexico — Inteligencia FinTech México",
@@ -1469,7 +1497,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Flink – Venture Capital",
@@ -1483,7 +1511,7 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Franco Martini",
@@ -1525,7 +1553,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Finanzas Transparentes | Finsus",
@@ -1539,7 +1567,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-17T16:13:21+00:00",
-   "ultima_vez": "2026-12-27T18:24:27+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Burcamp",
@@ -1581,7 +1609,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-29T18:52:49+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Microsip – El ERP hecho para tu empresa ¡Maximiza el potencial!",
@@ -1847,7 +1875,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-04T21:28:08+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Software gratis para administrar tu negocio — Maines ERP",
@@ -1866,7 +1894,7 @@
   {
    "empresa": "ApartadoMex — Finanzas, IA, CETES y SAT para México 2026",
    "web": "https://apartadomex.com.mx/",
-   "pais_probable": "Estados Unidos",
+   "pais_probable": "México",
    "rasgos": "inversion, ahorro, asesoria, empresas_b2b, regulada, latam, digital",
    "descripcion": "Portal de inteligencia financiera para México: análisis gubernamental, inversión y herramientas de IA para decisiones más inteligentes con tu dinero.",
    "instagram": "",
@@ -1875,7 +1903,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Negocios, marcas y servicios de México | NotiPortada",
@@ -1917,7 +1945,7 @@
    "mexicana": true,
    "parecido_pilou": 59,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "BBVA | The digital bank of the 21st century",
@@ -1931,7 +1959,21 @@
    "mexicana": false,
    "parecido_pilou": 59,
    "primera_vez": "2026-12-17T18:16:14+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
+  },
+  {
+   "empresa": "Asesoría financiera, ETF e inversiones | Vanguard Mexico",
+   "web": "https://www.vanguardmexico.com/",
+   "pais_probable": "México",
+   "rasgos": "inversion, ahorro, educacion, asesoria, regulada, latam",
+   "descripcion": "Vanguard Mexico, una de las compañías de inversión y fondos de inversión más grandes del mundo. Brindamos asesoría financiera en México, ETFs de bajo costo y más.",
+   "instagram": "",
+   "linkedin": "https://mx.linkedin.com/company/vanguard-mexico",
+   "email": "privacy@vanguard.com",
+   "mexicana": true,
+   "parecido_pilou": 59,
+   "primera_vez": "2026-12-31T20:28:54+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "DineroenImagen",
@@ -1945,7 +1987,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-20T17:43:37+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Préstamos Personales en Línea Finan.mx - Créditos Confiables",
@@ -1987,7 +2029,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Diario de Trading con IA para Traders | Awake Trader | Awake Trader",
@@ -2015,7 +2057,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Información sobre negocios financieros en México",
@@ -2043,11 +2085,11 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Latinas Invest — Money, Investing and Ownership for Latina Women",
-   "web": "https://www.latinasinvest.com/",
+   "web": "https://latinasinvest.com/",
    "pais_probable": "Colombia",
    "rasgos": "inversion, mujeres, educacion, latam",
    "descripcion": "Investing education by and for Latinas: why the wealth gap exists, how to start investing with what you have, the women to learn from, and how Latinas…",
@@ -2057,7 +2099,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-10-18T16:27:03+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "losbancos.mx - Noticias del sistema bancario mexicano.",
@@ -2071,7 +2113,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-17T18:16:14+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Fondos de Inversión en Monterrey | Planes Planifica Futuro",
@@ -2141,7 +2183,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-25T17:01:26+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "108 Investments | Gestión Patrimonial e Inversiones",
@@ -2183,7 +2225,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-30T18:29:50+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Pagoralia · Cobranza recurrente automatizada para empresas de servicios",
@@ -2323,7 +2365,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-11-10T20:21:49+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "The Org",
@@ -2379,7 +2421,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-11-26T22:11:57+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Finxard | Plataforma de Inversión y Análisis Bursátil en Colombia",
@@ -2393,7 +2435,7 @@
    "mexicana": false,
    "parecido_pilou": 53,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Banca Mifel | Sitio Personas",
@@ -2477,7 +2519,7 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-12-29T20:41:51+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "BullGround — Primero claridad. Después patrimonio.",
@@ -2491,7 +2533,21 @@
    "mexicana": true,
    "parecido_pilou": 53,
    "primera_vez": "2026-12-30T23:08:00+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
+  },
+  {
+   "empresa": "Tiempo Financiero | Noticias Económicas y Trading Argentina",
+   "web": "https://tiempofinanciero.com.ar/",
+   "pais_probable": "Argentina",
+   "rasgos": "inversion, ahorro, principiantes, regulada, latam, digital",
+   "descripcion": "Noticias económicas, análisis de mercados y reseñas de plataformas de trading en Argentina. Información actualizada sobre dólar, inflación, inversiones y finanzas personales.",
+   "instagram": "",
+   "linkedin": "",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 53,
+   "primera_vez": "2026-12-31T20:28:54+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "MiFinGuía — Bancos, seguros y herramientas en español",
@@ -2505,7 +2561,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Las2orillas.co: Historias, voces y noticias de Colombia",
@@ -2519,7 +2575,7 @@
    "mexicana": false,
    "parecido_pilou": 47,
    "primera_vez": "2026-12-04T21:28:08+00:00",
-   "ultima_vez": "2026-12-25T19:15:47+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Home - Revista Pro León",
@@ -2547,7 +2603,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Revista Veritas",
@@ -2575,7 +2631,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "BioBioChile - La Red de Prensa Más Grande de Chile",
@@ -2645,7 +2701,7 @@
    "mexicana": true,
    "parecido_pilou": 47,
    "primera_vez": "2026-10-16T14:17:50+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Puntored",
@@ -2973,7 +3029,7 @@
    "empresa": "POSTA",
    "web": "https://www.posta.com.mx/",
    "pais_probable": "México",
-   "rasgos": "mujeres, educacion, latam, digital",
+   "rasgos": "inversion, educacion, latam, digital",
    "descripcion": "Creamos contenidos innovadores dándole un toque cool y 100 por ciento confiable. Llevamos las noticias más destacadas con presencia en 16 estados de México",
    "instagram": "https://www.instagram.com/postamx/",
    "linkedin": "",
@@ -2981,7 +3037,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-18T16:27:03+00:00",
-   "ultima_vez": "2026-12-26T17:58:31+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Free Financial Guidance Advice for Women: Get Trusted Help",
@@ -2995,7 +3051,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-12T20:43:33+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Compare Online Loans by Country | CréditoLab",
@@ -3009,7 +3065,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-05T20:32:18+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Securities.io - Investable Science News: Blockchain, AI and Disruptive Technologies",
@@ -3037,7 +3093,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-19T19:09:32+00:00",
-   "ultima_vez": "2026-12-19T17:30:44+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "One moment, please...",
@@ -3079,7 +3135,7 @@
    "mexicana": true,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-16T14:12:38+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Home - GBM",
@@ -3163,7 +3219,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-10-22T17:55:44+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Inicio - FIMSE Asesoría Patrimonial Independiente S de RL de CV",
@@ -3205,7 +3261,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-11-02T22:15:29+00:00",
-   "ultima_vez": "2026-12-30T23:08:00+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Desarrollo de software en Argentina | DevelopArgentina",
@@ -3429,7 +3485,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-12-24T19:30:12+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Parking Page",
@@ -3443,7 +3499,7 @@
    "mexicana": false,
    "parecido_pilou": 41,
    "primera_vez": "2026-12-24T19:30:12+00:00",
-   "ultima_vez": "2026-12-29T20:41:51+00:00"
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   },
   {
    "empresa": "Inicio | EL CEO",
@@ -3472,6 +3528,20 @@
    "parecido_pilou": 41,
    "primera_vez": "2026-12-26T17:58:31+00:00",
    "ultima_vez": "2026-12-26T17:58:31+00:00"
+  },
+  {
+   "empresa": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+   "web": "https://www.shopify.com/",
+   "pais_probable": "Argentina",
+   "rasgos": "inversion, educacion, latam, digital",
+   "descripcion": "Try Shopify free. Build or grow your business fast with AI. Get more than ecommerce software with tools to manage every part of your business.",
+   "instagram": "https://www.instagram.com/shopify/",
+   "linkedin": "https://www.linkedin.com/company/shopify",
+   "email": "",
+   "mexicana": false,
+   "parecido_pilou": 41,
+   "primera_vez": "2026-12-31T20:28:54+00:00",
+   "ultima_vez": "2026-12-31T20:28:54+00:00"
   }
  ]
 }
